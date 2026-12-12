@@ -2,7 +2,7 @@ class AppConfig {
   AppConfig._();
 
   static const String appName = 'QuantumGuard';
-  static const String vendor = 'Postcuantica';
+  static const String vendor = 'Postcuántica';
   static const String appVersion = '1.0.0';
 
   /// API base URL. Override at build time with:
